@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Campus Navigation</title>
+
+    <!-- vis.js library -->
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        .controls {
+            margin: 15px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+
+        #network {
+            width: 90%;
+            height: 400px;
+            border: 2px solid black;
+            margin: auto;
+            background-color: white;
+        }
+
+        #output {
+            margin-top: 20px;
+            font-weight: bold;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🎓 Smart Campus Navigation</h1>
+
+<!-- Find Shortest Path -->
+<div class="controls">
+    <h3>Find Shortest Path</h3>
+    <input type="text" id="start" placeholder="Enter start location">
+    <button onclick="findPath()">Find Path</button>
+</div>
+
+<!-- Add Node -->
+<div class="controls">
+    <h3>Add New Location</h3>
+    <input type="text" id="newNode" placeholder="Location name">
+    <button onclick="addNode()">Add Location</button>
+</div>
+
+<!-- Add Edge -->
+<div class="controls">
+    <h3>Add New Path</h3>
+    <input type="text" id="node1" placeholder="Location 1">
+    <input type="text" id="node2" placeholder="Location 2">
+    <input type="number" id="weight" placeholder="Distance">
+    <button onclick="addEdge()">Add Path</button>
+</div>
+
+<!-- Graph Display -->
+<div id="network"></div>
+
+<!-- Output -->
+<pre id="output"></pre>
+
+<!-- JS file -->
+<script src="script.js"></script>
+
+</body>
+</html>
